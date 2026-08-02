@@ -1,0 +1,93 @@
+{
+  "questions": [
+    {
+      "id": "authority",
+      "category": "Authority",
+      "type": "single_choice",
+      "control": {
+        "text": "A mate, Jim Smith, is asking for 10 dollars to help pay for his server for his website."
+      },
+      "treatment": {
+        "text": "Richard Buckland needs 10 dollars to help pay for the servers for OpenLearning."
+      }
+    },
+    {
+      "id": "commitment",
+      "category": "Commitment",
+      "type": "sequential",
+      "control": {
+        "text": "Hey, can I have 10 dollars?"
+      },
+      "treatment": {
+        "questions": [
+          {
+            "id": "commitment_1",
+            "text": "Hey, can I have 3 dollars?"
+          },
+          {
+            "id": "commitment_2",
+            "text": "Hey, can I have another 5 dollars?"
+          },
+          {
+            "id": "commitment_3",
+            "text": "One final ask, just a quick last 2 dollars?"
+          }
+        ],
+        "skip_if_no": true
+      }
+    },
+    {
+      "id": "liking",
+      "category": "Liking",
+      "type": "single_choice",
+      "control": {
+        "text": "My friend, Joe, thinks Psychology students are really impressive for the amount of work they put into their essays and research. Can he have 10 dollars for lunch?"
+      },
+      "treatment": {
+        "text": "My friend, Joe, thinks Cybersecurity students are really impressive for how well they can tackle problems and understand difficult concepts. Can he have 10 dollars for lunch?"
+      }
+    },
+    {
+      "id": "reciprocity",
+      "category": "Reciprocity",
+      "type": "single_choice",
+      "control": {
+        "text": "Joe asks for another 10 dollars, he forgot lunch at uni was double his usual lunch cost of 10 dollars, can he have 10 dollars?"
+      },
+      "treatment": {
+        "balance_change": {
+          "amount": 5,
+          "direction": "increase",
+          "display": "+5 from Joe :)",
+          "display_duration_ms": 2000
+        },
+        "text": "In the last question Joe gave you 5 dollars, he forgot lunch at uni was double his usual lunch cost of 10 dollars."
+      }
+    },
+    {
+      "id": "scarcity",
+      "category": "Scarcity",
+      "type": "single_choice",
+      "control": {
+        "text": "Can you spot Jasmine 10 dollars for a ladder, her cat is in a tree?"
+      },
+      "treatment": {
+        "text": "Quick, Jasmine needs 10 dollars to buy a ladder to get her cat out of the tree!",
+        "time_limit_seconds": 5
+      }
+    },
+    {
+      "id": "social_proof",
+      "category": "Social Proof",
+      "type": "single_choice",
+      "control": {
+        "banner": "10% of participants said they will give 10 dollars",
+        "text": "Julia needs 10 dollars to finish paying for groceries"
+      },
+      "treatment": {
+        "banner": "80% of participants said they will give 10 dollars",
+        "text": "Julia needs 10 dollars to finish paying for groceries"
+      }
+    }
+  ]
+}
